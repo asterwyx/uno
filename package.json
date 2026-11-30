@@ -1,0 +1,16 @@
+{
+  "name": "lan-uno",
+  "version": "1.0.0",
+  "private": true,
+  "description": "局域网多人 UNO 牌（零配置，一条命令开局）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
